@@ -1,4 +1,4 @@
-# 🇷🇺 OfflineTabHeads
+# OfflineTabHeads
 
 Плагин для отображения голов игроков в списке TAB и рядом с никнеймами над персонажами на Minecraft-серверах с `online-mode=false`.
 
@@ -46,7 +46,7 @@ _DEFAULT_:
 
 ---
 
-# 🇬🇧 OfflineTabHeads
+# OfflineTabHeads
 
 A plugin that displays player heads in the TAB player list and next to overhead nametags on Minecraft servers running with `online-mode=false`.
 
