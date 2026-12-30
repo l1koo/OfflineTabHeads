@@ -1,0 +1,14 @@
+name: OfflineTabHeads
+main: ru.tabheads.OfflineTabHeads
+version: ${project.version}
+folia-supported: true
+api-version: '1.21.9'
+depend: [TAB]
+softdepend: [SkinsRestorer]
+commands:
+  tabhead:
+    permission: offlinetabheads.check
+    usage: /tabhead <player>
+permissions:
+  offlinetabheads.check:
+    default: op
